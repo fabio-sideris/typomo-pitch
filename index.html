@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Space+Grotesk:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&display=swap"
       rel="stylesheet"
     />
     <style>
@@ -20,7 +20,7 @@
         min-height: 100dvh;
         background: #171717;
         color: #f1f1f1;
-        font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
         line-height: 1.65;
         display: flex;
         justify-content: center;
@@ -71,7 +71,7 @@
         position: relative;
         width: 100%;
         aspect-ratio: 16 / 9;
-        border-radius: 16px;
+        border-radius: 0;
         overflow: hidden;
         background: #101010;
         border: 1px solid rgba(241, 241, 241, 0.16);
@@ -88,7 +88,7 @@
       /* Pitch Section */
       .pitch-card {
         padding: 26px 22px;
-        border-radius: 16px;
+        border-radius: 0;
         background: linear-gradient(145deg, rgba(37, 37, 37, 0.94), rgba(20, 20, 20, 0.97));
         border: 1px solid rgba(241, 241, 241, 0.14);
         display: flex;
@@ -98,7 +98,7 @@
 
       .pitch-card h2 {
         margin: 0;
-        font-family: "Fraunces", serif;
+        font-family: "Fraunces", Georgia, serif;
         font-size: 1.35rem;
         font-weight: 400;
       }
@@ -107,35 +107,6 @@
         margin: 0;
         color: #dcdcdc;
         font-size: 1rem;
-      }
-
-      .highlights {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 12px;
-        margin-top: 4px;
-      }
-
-      .highlight-box {
-        padding: 14px 16px;
-        border-radius: 12px;
-        background: rgba(255, 255, 255, 0.04);
-        border: 1px solid rgba(255, 255, 255, 0.09);
-      }
-
-      .highlight-box span {
-        display: block;
-        font-size: 0.75rem;
-        text-transform: uppercase;
-        letter-spacing: 0.1em;
-        color: #9e9e9e;
-        margin-bottom: 4px;
-      }
-
-      .highlight-box strong {
-        font-weight: 500;
-        font-size: 0.95rem;
-        color: #f1f1f1;
       }
 
       .actions {
@@ -150,7 +121,7 @@
         justify-content: center;
         min-height: 46px;
         padding: 0 20px;
-        border-radius: 10px;
+        border-radius: 0;
         font-size: 0.95rem;
         font-weight: 600;
         text-decoration: none;
@@ -181,7 +152,7 @@
           onerror="this.style.display='none'"
         />
         <p class="eyebrow">DFP008 · Artifice: Aesthetics &amp; Ethics of AI -- P3-G1</p>
-        <h1>.typomo </h1>
+        <h1>.typomo</h1>
       </header>
 
       <!-- VIDEO SECTION -->
@@ -215,7 +186,7 @@
           strictly on the installation machine, while visitors take home an offline-rendered
           typographic keepsake via a zero-storage QR code.
         </p>
-
+      </section>
 
       <!-- OPTIONAL: Uncomment if you also upload pitch.pdf to the same repo -->
       <!--
@@ -226,7 +197,7 @@
 
       <footer>
         <span>TU/e Industrial Design · ARTIFICE Squad 2026</span>
-        <span>Fabio Sideris, Mariam Gigiberia, Mario de Paz Lopez </span>
+        <span>Fabio Sideris, Mariam Gigiberia, Mario de Paz Lopez</span>
       </footer>
     </main>
   </body>
